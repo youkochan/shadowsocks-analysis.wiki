@@ -2,4 +2,4 @@
 
 ## new functions
 
-* [user traffic management]()
+* [user traffic management](https://github.com/youkochan/shadowsocks-analysis/wiki/user-traffic-management)
